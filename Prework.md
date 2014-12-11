@@ -69,7 +69,7 @@ GitHub is a web-based hosting and communication service for software development
 
 1. Sign up for a GitHub account at [https://github.com/](https://github.com/)
 2. Make sure to add a profile picture and your full name, since this will help me learn your name.
-3. Email me (nick@theironyard.com) the username you choose so that I can get you added to the group we'll be using for class.
+3. Email me (nick AT theironyard DOT com) the username you choose so that I can get you added to the group we'll be using for class.
 
 ### Supplemental
 Check out the [GitHub Guides](https://guides.github.com/) if you want to learn how to use GitHub prior to class.
