@@ -2,6 +2,7 @@
 
 ### Introduction to Ruby and Programming
 
+- Using your terminal
 - Starting and using IRb/Pry
 - Ruby basic datatypes, including arrays and hashes
 - Explanation of symbols
