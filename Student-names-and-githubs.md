@@ -1,18 +1,18 @@
 - Zach Roof -
-- Jesse Robinson -
+- Jesse Robinson - https://github.com/j3robinson1
 - Matt Gallo -
-- Stephanie Lauziere -
-- Malachi Gray -
-- William Holt -
-- Troy Lima -
-- Ryan Mitchell -
+- Stephanie Lauziere - https://github.com/salauzie
+- Malachi Gray - https://github.com/graymd
+- William Holt - https://github.com/wtholt
+- Troy Lima - https://github.com/harborboy
+- Ryan Mitchell - https://github.com/posgarou
 - Robbi Kenney -
-- Travis Nesland -
-- John Saady -
+- Travis Nesland - https://github.com/tnez
+- John Saady - https://github.com/SaaJoh0783
 - Adam Kelsey -
 - Greg Pelfrey -
 - Jon Courtney -
-- Lindsay Williams -
+- Lindsay Williams - https://github.com/williamsl25
 - Mark Lohr -
 - Jacqueline Tremblay -
 - William Griffin -
