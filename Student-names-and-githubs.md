@@ -1,6 +1,6 @@
-- Zach Roof -
+- Zach Roof - https://github.com/zachroof
 - Jesse Robinson - https://github.com/j3robinson1
-- Matt Gallo -
+- Matt Gallo - https://github.com/matthewgallo
 - Stephanie Lauziere - https://github.com/salauzie
 - Malachi Gray - https://github.com/graymd
 - William Holt - https://github.com/wtholt
@@ -10,10 +10,10 @@
 - Travis Nesland - https://github.com/tnez
 - John Saady - https://github.com/SaaJoh0783
 - Adam Kelsey -
-- Greg Pelfrey -
-- Jon Courtney -
-- Lindsay Williams - 
-- Mark Lohr -
+- Greg Pelfrey - https://github.com/GregPelfrey
+- Jon Courtney - https://github.com/JSomething
+- Lindsay Williams - https://github.com/williamsl25
+- Mark Lohr - https://github.com/marklohr
 - Jacqueline Tremblay - https://github.com/JacqAttaq
-- William Griffin -
-- Kimokeo Rabang - 
+- William Griffin - https://github.com/williamgriffin
+- Kimokeo Rabang - https://github.com/Kimokeo
