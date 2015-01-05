@@ -12,8 +12,8 @@
 - Adam Kelsey -
 - Greg Pelfrey -
 - Jon Courtney -
-- Lindsay Williams - https://github.com/williamsl25
+- Lindsay Williams - 
 - Mark Lohr -
-- Jacqueline Tremblay -
+- Jacqueline Tremblay - https://github.com/JacqAttaq
 - William Griffin -
 - Kimokeo Rabang - 
