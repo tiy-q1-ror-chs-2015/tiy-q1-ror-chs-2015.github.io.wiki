@@ -14,8 +14,13 @@
       # Size 
       name = "Nick"
       name.size
+      # => 4
+      text = "Dude sup"
+      text.size
+      # => 8
       # .to_i
       number = "4232"
       number.to_i
+      # => 4232
 </code>
 
