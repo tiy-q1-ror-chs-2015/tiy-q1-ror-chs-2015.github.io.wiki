@@ -9,7 +9,7 @@
 - Robbi Kenney -
 - Travis Nesland - https://github.com/tnez
 - John Saady - https://github.com/SaaJoh0783
-- Adam Kelsey -
+- Adam Kelsey - https://github.com/adam-kelsey
 - Greg Pelfrey - https://github.com/GregPelfrey
 - Jon Courtney - https://github.com/JSomething
 - Lindsay Williams - https://github.com/williamsl25
