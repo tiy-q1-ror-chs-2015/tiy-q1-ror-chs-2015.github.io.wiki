@@ -6,7 +6,7 @@
 - William Holt - https://github.com/wtholt
 - Troy Lima - https://github.com/harborboy
 - Ryan Mitchell - https://github.com/posgarou
-- Robbi Kenney -
+- Robbi Kenney - https://github.com/2gingersnaps
 - Travis Nesland - https://github.com/tnez
 - John Saady - https://github.com/SaaJoh0783
 - Adam Kelsey - https://github.com/adam-kelsey
