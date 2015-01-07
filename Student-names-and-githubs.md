@@ -15,5 +15,5 @@
 - Lindsay Williams - https://github.com/williamsl25
 - Mark Lohr - https://github.com/marklohr
 - Jacqueline Tremblay - https://github.com/JacqAttaq
-- William Griffin - https://github.com/wgriffin
+- William Griffin - https://github.com/wgriffin5
 - Kimokeo Rabang - https://github.com/Kimokeo
