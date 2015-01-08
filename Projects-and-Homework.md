@@ -77,3 +77,16 @@ Finish tic tac toe. Check for wins. Tell the user to move again if they choose a
 
 Do all of the above - Will buy someone a beer on Friday if they do all of the above.
 
+# Day 4 - Jan 8th 2015
+
+Horse racing game. (More complicated because they have Friday and the whole weekend)
+
+Rules:
+
+- Must use at least two classes
+- Must have at least 4 horses (All horses can NOT be different classes!
+- User input must affect at least one horse's speed
+- Must out put the horses' paths (even as simple as "---'horse 1'") as race progresses
+- Goals: classes, methods, passing arguments to methods, thinking about the design and how classes interface with each other, DRYness, making a complete & interesting & good program
+
+
