@@ -79,6 +79,8 @@ Do all of the above - Will buy someone a beer on Friday if they do all of the ab
 
 # Day 4 - Jan 8th 2015
 
+## Assignment 1
+
 Horse racing game. (More complicated because they have Friday and the whole weekend)
 
 Rules:
@@ -88,5 +90,15 @@ Rules:
 - User input must affect at least one horse's speed
 - Must out put the horses' paths (even as simple as "---'horse 1'") as race progresses
 - Goals: classes, methods, passing arguments to methods, thinking about the design and how classes interface with each other, DRYness, making a complete & interesting & good program
+
+## Assignment 2
+
+Create a restaurant.
+
+- Give me a menu of all of the foods you offer.
+- Allow me to order food via typing in the name.
+- It should keep a running count of food I have ordered as well as the costs associated with each item (like a receipt
+- It should also keep a total cost
+- There should be some way to add or remove items from the menu
 
 
