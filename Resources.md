@@ -32,3 +32,6 @@
 - [Michael Hartl's Ruby on Rails Tutorial](http://www.railstutorial.org/)
 - [Rails for Zombies](http://railsforzombies.org/)
 
+# Misc
+
+- [Rails Vagrant Boxes](https://railsbox.io/) - Rails vagrant boxes
