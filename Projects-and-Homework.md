@@ -101,4 +101,11 @@ Create a restaurant.
 - It should also keep a total cost
 - There should be some way to add or remove items from the menu
 
+# Day 6 - January 12th 2015
+
+Using your HTML and CSS knowledge, create a website about anything you would like.
+
+- Minimum of 3 pages (index, 2 others)
+- Research, learn and document how to use 5 CSS tags and/or special properties
+- Be ready to talk about them tomorrow during class!
 
