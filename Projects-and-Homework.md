@@ -117,6 +117,8 @@ https://github.com/nbucciarelli?tab=repositories
 
 You can use your own GitHub if you'd like.
 
+Robert's assignment: Explore HTML5 tags.
+
 ### Tips:
 
 - Work from the TOP down
