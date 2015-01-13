@@ -109,3 +109,11 @@ Using your HTML and CSS knowledge, create a website about anything you would lik
 - Research, learn and document how to use 5 CSS tags and/or special properties
 - Be ready to talk about them tomorrow during class!
 
+# Day 7 - January 13th 2015
+
+Replicate as much of the website as you can 
+
+https://github.com/nbucciarelli?tab=repositories
+
+Work from the TOP down. Don't do too much at once or you will be overwhelmed.
+
