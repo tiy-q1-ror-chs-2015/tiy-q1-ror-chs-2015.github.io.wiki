@@ -115,5 +115,13 @@ Replicate as much of the website as you can
 
 https://github.com/nbucciarelli?tab=repositories
 
-Work from the TOP down. Don't do too much at once or you will be overwhelmed.
+You can use your own GitHub if you'd like.
+
+### Tips:
+
+- Work from the TOP down
+   - Don't do too much at once or you will be overwhelmed.
+- Outline your outlier boxes before working on the internal ones
+   - Feel free to use arbitrary colors to outline/color the boxes temporarily
+
 
