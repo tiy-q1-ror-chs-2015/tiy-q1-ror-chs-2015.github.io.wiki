@@ -127,3 +127,15 @@ Robert's assignment: Explore HTML5 tags.
    - Feel free to use arbitrary colors to outline/color the boxes temporarily
 
 
+# Day 8 - January 14th 2015
+
+You will be creating me a website! Be creative. It's easier if you create a website about something you're interested in.
+
+- Use sinatra
+- Figure out how to include CSS into your sinatra project
+- Have a layout
+- Use multiple pages (minimum of 3)
+- Use the 'Faker' gem for at least one of the pages content - https://github.com/stympy/faker
+- All of your content must be inside the server
+- Organize your githubs (Make a readme and describe how you organize it)
+- MUST LOOK DECENT!
