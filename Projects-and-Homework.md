@@ -139,3 +139,18 @@ You will be creating me a website! Be creative. It's easier if you create a webs
 - All of your content must be inside the server
 - Organize your githubs (Make a readme and describe how you organize it)
 - MUST LOOK DECENT!
+
+# Day 9 - January 15th 2014
+
+- Create a blog website
+- no css required
+- need each CRUD
+- after edit, repopulate all the fields and then redirect
+- front page- list of posts
+- text area - research this and use it for content
+
+#### each post has a 
+
+- title
+- content
+- research twitter bootstrap if you would like! http://getbootstrap.com/
