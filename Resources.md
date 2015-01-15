@@ -12,6 +12,7 @@
 - [Learn Ruby the Hard Way](http://ruby.learncodethehardway.org/) - in-depth book about Ruby
 - [RegexOne](http://regexone.com/) - learn regular expressions <em>if you dare</em>
 - [Rubular](http://rubular.com/) - Experiment with Regular Expressions
+- [Strftime Presets](http://www.foragoodstrftime.com/) - Strftime presets
 
 # Command line, Git
 
