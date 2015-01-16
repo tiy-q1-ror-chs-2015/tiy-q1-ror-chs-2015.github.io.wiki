@@ -19,3 +19,7 @@ Loop through the numbers from 1-100. If the number is divisible by 3, display Fi
 Result: 
 
     1, 2, Fizz, 4, Buzz, Fizz, 7, 8, Fizz, Buzz, 11, Fizz, 13, 14, Fizz Buzz, 16...
+
+### Ladder Climber
+
+Write a function that accepts a parameter for the amount of steps in a ladder. That function will tell me how many ways you can climb a ladder moving 1 step or 2 steps at a time.
