@@ -154,3 +154,11 @@ You will be creating me a website! Be creative. It's easier if you create a webs
 - title
 - content
 - research twitter bootstrap if you would like! http://getbootstrap.com/
+
+### Day 11 - January 20th 2015
+
+- Create a rails application that has basic CRUD. 
+- Any type of application is fine. 
+- 1 model
+- 1 controller required
+- Strongly suggest doing more than 1!
