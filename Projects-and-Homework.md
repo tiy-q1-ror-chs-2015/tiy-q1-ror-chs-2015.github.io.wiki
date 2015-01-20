@@ -162,3 +162,7 @@ You will be creating me a website! Be creative. It's easier if you create a webs
 - 1 model
 - 1 controller required
 - Strongly suggest doing more than 1!
+
+Tomorrow:
+- CRUD review
+- Error handling/Validation
