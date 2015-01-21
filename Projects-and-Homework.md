@@ -176,6 +176,6 @@ We are creating a tracking system for a patient as he/she goes through a hospita
 - Date of Birth (date selector field - Only dates 10 years or earlier)
 - Description (text field - Will be a description of why the patient is at the hospital) 
 - Gender (Radio button)
-- (Select box)
+- Blood Type (Select box)
 
 All of these fields are required!
