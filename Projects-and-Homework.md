@@ -166,3 +166,16 @@ You will be creating me a website! Be creative. It's easier if you create a webs
 Tomorrow:
 - CRUD review
 - Error handling/Validation
+
+### Day 12 - January 21st 2015 -  (Hospital v1)
+
+We are creating a tracking system for a patient as he/she goes through a hospital. Today you will create the basic CRUD.
+
+- First name (Text field)
+- Last name (Text field)
+- Date of Birth (date selector field - Only dates 10 years or earlier)
+- Description (text field - Will be a description of why the patient is at the hospital) 
+- Gender (Radio button)
+- (Select box)
+
+All of these fields are required!
