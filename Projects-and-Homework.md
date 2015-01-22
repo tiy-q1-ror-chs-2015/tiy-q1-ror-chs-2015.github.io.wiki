@@ -127,7 +127,7 @@ Robert's assignment: Explore HTML5 tags.
    - Feel free to use arbitrary colors to outline/color the boxes temporarily
 
 
-# Day 8 - January 14th 2015
+### Day 8 - January 14th 2015
 
 You will be creating me a website! Be creative. It's easier if you create a website about something you're interested in.
 
@@ -140,7 +140,7 @@ You will be creating me a website! Be creative. It's easier if you create a webs
 - Organize your githubs (Make a readme and describe how you organize it)
 - MUST LOOK DECENT!
 
-# Day 9 - January 15th 2014
+### Day 9 - January 15th 2014
 
 - Create a blog website
 - no css required
@@ -180,7 +180,7 @@ We are creating a tracking system for a patient as he/she goes through a hospita
 
 All of these fields are required!
 
-# Day 13 - January 22nd 2015 - (Hospital v2)
+### Day 13 - January 22nd 2015 - (Hospital v2)
 
 Change your relationships up a bit. You need to add Hospitals/Facilities and Medications. Your patients should live under your facilities and your medications should live under your patients. You should be able to create multiple facilities and have many patients there. Your medications should also be related to your patients. You should be able to have many medications.
 
