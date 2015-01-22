@@ -179,3 +179,12 @@ We are creating a tracking system for a patient as he/she goes through a hospita
 - Blood Type (Select box)
 
 All of these fields are required!
+
+# Day 13 - January 22nd 2015 - (Hospital v2)
+
+Change your relationships up a bit. You need to add Hospitals/Facilities and Medications. Your patients should live under your facilities and your medications should live under your patients. You should be able to create multiple facilities and have many patients there. Your medications should also be related to your patients. You should be able to have many medications.
+
+#### Research
+
+- Join tables
+- Has Many Through relationships
