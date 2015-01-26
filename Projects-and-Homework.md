@@ -194,3 +194,5 @@ Change your relationships up a bit. You need to add Hospitals/Facilities and Med
 I want you to create a new entity called "Doctors" that live inside of hospitals and/or patients. The Doctors should have a polymorphic relationship between patients and Hospitals. They should not belong to both. Think of these doctors as independent physicians who work wherever they want, consulting for the patients who go to the hospital.
 
 I also want you to change the relationship between patients and medications. Make them go through a join table
+
+Please use HAML.
