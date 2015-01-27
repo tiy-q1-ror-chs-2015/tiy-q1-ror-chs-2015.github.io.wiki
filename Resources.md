@@ -37,3 +37,7 @@
 # Misc
 
 - [Rails Vagrant Boxes](https://railsbox.io/) - Rails vagrant boxes
+
+# Gems
+
+- [Reform](https://github.com/apotonick/reform) - Reform gem (Form/Validation gem)
