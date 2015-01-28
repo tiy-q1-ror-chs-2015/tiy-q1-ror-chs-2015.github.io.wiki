@@ -34,6 +34,11 @@
 - [Michael Hartl's Ruby on Rails Tutorial](http://www.railstutorial.org/)
 - [Rails for Zombies](http://railsforzombies.org/)
 
+# Text Editor Stuff
+
+- [Sublime Package Control](https://packagecontrol.io/) - Package manager for Sublime Text
+- [Emmet](http://emmet.io/) - Super awesome shortcuts
+
 # Misc
 
 - [Rails Vagrant Boxes](https://railsbox.io/) - Rails vagrant boxes
