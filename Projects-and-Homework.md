@@ -199,12 +199,12 @@ Please use HAML.
 
 ### Day 17 - January 29th - Group Projects!
 
-1 - Mark Lohr, Jesse Robinson, John Saady
-2 - Jacqueline Tremblay, Matt Gallo, Ryan Mitchell
-3 - Robbi Kenney, Kimokeo Rabang, Travis Nesland
-4 - Jon Courtney, William Holt, Stephanie Lauziere
-5 - Malachi Gray, William Griffin, Lindsay Williams
-6 - Zach Roof, Troy Lima, Adam Kelsey
+- Mark Lohr, Jesse Robinson, John Saady
+- Jacqueline Tremblay, Matt Gallo, Ryan Mitchell
+- Robbi Kenney, Kimokeo Rabang, Travis Nesland
+- Jon Courtney, William Holt, Stephanie Lauziere
+- Malachi Gray, William Griffin, Lindsay Williams
+- Zach Roof, Troy Lima, Adam Kelsey
 
 Group project assignment:
 
