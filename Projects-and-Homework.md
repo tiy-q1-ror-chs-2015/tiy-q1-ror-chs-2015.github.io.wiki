@@ -220,3 +220,11 @@ Group project assignment:
   - What will you do today?
   - What gave you issues?
 - Keep track of what you do and how long it took you to do things (This will benefit you greatly!)
+
+### Day 20 - February 2nd - Hospital v4
+
+- Use the Workflow gem we used today to control patient statuses.
+- The patient will be transferred from the waiting room, to doctor checkup, to xrays, to surgery, to paying bills, to leaving.
+- The patients should be able to jump directly from the waiting room to every status except paying bills
+- This will involve multiple events for each state!
+- Certain states you shouldn't enter into from other states.
