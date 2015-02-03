@@ -228,3 +228,8 @@ Group project assignment:
 - The patients should be able to jump directly from the waiting room to every status except paying bills
 - This will involve multiple events for each state!
 - Certain states you shouldn't enter into from other states.
+
+### Day 21 - February 3rd - Hospital v5
+
+- Create search for Doctors, Patients, Medications and Hospitals.
+- Try to consolidate all of the searches into 1 view/controller.
