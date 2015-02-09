@@ -282,4 +282,5 @@ When a comment is created, an email needs to be sent to the opposite user. For e
 - https://coderwall.com/p/qwx3qa
 - Description
 - Comment Stream
+- Rails Mailer - http://guides.rubyonrails.org/action_mailer_basics.html
 - 100% Styled. This MUST look good! This is going to be huge on your portfolio
