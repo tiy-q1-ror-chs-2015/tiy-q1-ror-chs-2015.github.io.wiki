@@ -284,3 +284,4 @@ When a comment is created, an email needs to be sent to the opposite user. For e
 - Comment Stream
 - Rails Mailer - http://guides.rubyonrails.org/action_mailer_basics.html
 - 100% Styled. This MUST look good! This is going to be huge on your portfolio
+- Whitelisting devise - https://github.com/TIY-Q3-ROR-CHS-2014/GutHub/blob/master/app/controllers/application_controller.rb#L5
