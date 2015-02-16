@@ -44,6 +44,7 @@
 
 - [Rails Vagrant Boxes](https://railsbox.io/) - Rails vagrant boxes
 - [Code Review](https://github.com/thoughtbot/guides/tree/master/code-review) - Code review guidelines.
+
 # Gems
 
 - [Reform](https://github.com/apotonick/reform) - Reform gem (Form/Validation gem)
