@@ -354,7 +354,7 @@ Play around with AJAX. Have fun! Make something crazy.
 
 ====
 
-###### Group 7
+###### Group 7 (//noComment)
 
 - Ryan Mitchell
 - Adam Kelsey
