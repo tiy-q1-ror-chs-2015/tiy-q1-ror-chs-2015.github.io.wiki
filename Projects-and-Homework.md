@@ -294,12 +294,7 @@ Convert your workflow links to AJAX put requests.
 
 Play around with AJAX. Have fun! Make something crazy.
 
-
-
-
-
-
-# Team Project
+### Febuary 18th - Collaboration Project (Rails and Front End)
 
 ====
 
@@ -352,3 +347,25 @@ Play around with AJAX. Have fun! Make something crazy.
 - William Griffin
 - tyler cecchi
 - raven askew
+
+Group project assignment:
+
+- Main repository will exist on: https://github.com/tiy-q1-ror-chs-2015/
+- You can come up with a team name if you want.
+- Each member must contribute to the main repository.
+- Each member's work will be on a fork and submitted to the main repo via a pull request
+- You are not allowed to merge your own pull request, another member on the team needs to do a code review and make comments. If changes are needed another member will perform the merge
+- All work contributing to the main repo will be in a feature/fix branch, meaning your main repository will be working at all times
+- The group project can be anything. It must not only have some design to it, but will be a fully functioning application
+- Perform stand up meetings
+  - What did you do yesterday?
+  - What will you do today?
+  - What gave you issues?
+- Keep those standup meetings in your repository somewhere!
+- Keep track of what you do and how long it took you to do things (This will benefit you greatly!)
+
+
+
+
+
+
