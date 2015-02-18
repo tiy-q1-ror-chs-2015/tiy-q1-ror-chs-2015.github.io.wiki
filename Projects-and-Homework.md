@@ -348,7 +348,7 @@ Play around with AJAX. Have fun! Make something crazy.
 
 - William Holt
 - Kimokeo Rabang
--Jacqueline Tremblay
+- Jacqueline Tremblay
 - allston schwartz
 - courtland gaba
 
