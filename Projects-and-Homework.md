@@ -298,12 +298,16 @@ Play around with AJAX. Have fun! Make something crazy.
 
 ====
 
+###### Group 1
+
 - Zach Roof
 - Jesse Robinson
 - brent oneill
 - veronika stetter
 
 ====
+
+###### Group 2
 
 - Malachi Gray 
 - Robbi Kenney
@@ -312,12 +316,16 @@ Play around with AJAX. Have fun! Make something crazy.
 
 ====
 
+###### Group 3
+
 - Travis Nesland
 - Stephanie Lauziere
 - valerie harvey
 - Lindsay Eisberg
 
 ====
+
+###### Group 4
 
 - John Saady
 - Mark Lohr
@@ -327,12 +335,16 @@ Play around with AJAX. Have fun! Make something crazy.
 
 ====
 
+###### Group 5
+
 - Jon Courtney
 - Matt Gallo
 - imee cuison
 - ronald prater
 
 ====
+
+###### Group 6
 
 - William Holt
 - Kimokeo Rabang
@@ -341,6 +353,8 @@ Play around with AJAX. Have fun! Make something crazy.
 - courtland gaba
 
 ====
+
+###### Group 7
 
 - Ryan Mitchell
 - Adam Kelsey
