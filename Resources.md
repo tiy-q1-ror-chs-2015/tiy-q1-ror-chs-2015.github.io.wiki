@@ -48,3 +48,4 @@
 # Gems
 
 - [Reform](https://github.com/apotonick/reform) - Reform gem (Form/Validation gem)
+- [Rails ERC](http://voormedia.github.io/rails-erd/) - Builds a graph for rails relationships
