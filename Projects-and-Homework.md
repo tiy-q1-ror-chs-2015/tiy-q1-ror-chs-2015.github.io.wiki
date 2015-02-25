@@ -378,8 +378,14 @@ Group project assignment:
 - Keep those standup meetings in your repository somewhere!
 - Keep track of what you do and how long it took you to do things (This will benefit you greatly!)
 
+### February 24th 2015 - Models Helper Tests
 
+- Create as many model tests as you can
+- Move logic from views into helpers (As to make it testable)
+- Create as many helper tests as you can
 
+### February 25th 2015 - Models Helper Tests
 
+- At least 10 integration tests please!
 
 
