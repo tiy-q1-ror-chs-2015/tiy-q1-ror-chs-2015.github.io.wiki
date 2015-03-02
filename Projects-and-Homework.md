@@ -388,4 +388,11 @@ Group project assignment:
 
 - At least 10 integration tests please!
 
+### March 2nd 2015 - Angular Day 1
+
+Create me a calculator in Angular.
+
+- Addition
+- Subtraction
+- Clear button
 
