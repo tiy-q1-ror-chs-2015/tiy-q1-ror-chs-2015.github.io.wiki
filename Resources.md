@@ -47,6 +47,7 @@
 - [Code Review](https://github.com/thoughtbot/guides/tree/master/code-review) - Code review guidelines.
 - [Vanity URLS](http://blog.teamtreehouse.com/creating-vanity-urls-in-rails) - https://twitter.com/n_bucciarelli for example
 - [DevDocs - OMG](http://devdocs.io/) - Amazeballs developer documentation.
+- ssh -i keyfile_location.pem ec2-user@public_ip
 
 # Gems
 
