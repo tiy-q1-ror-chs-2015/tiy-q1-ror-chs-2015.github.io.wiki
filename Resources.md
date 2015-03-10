@@ -35,6 +35,7 @@
 - [Learn Ruby on Rails](http://learn-rails.com/learn-ruby-on-rails.html)
 - [Michael Hartl's Ruby on Rails Tutorial](http://www.railstutorial.org/)
 - [Rails for Zombies](http://railsforzombies.org/)
+- [Devise + Angular](https://technpol.wordpress.com/2014/04/17/rails4-angularjs-csrf-and-devise/)
 
 # Text Editor Stuff
 
