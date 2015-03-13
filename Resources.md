@@ -58,3 +58,4 @@
 - [Protect Attributes](https://github.com/rails/protected_attributes) - Don't like strong parameters? You can whitelist the old school way with this gem.
 - [Shoulda](https://github.com/thoughtbot/shoulda) - shoulda - Makes tests easy on the fingers and the eyes
 - [Grape](https://github.com/intridea/grape) - Rails API 
+- [Angular Rails CSRF](https://github.com/jsanders/angular_rails_csrf) - Fixes the CSRF in Rails + ANgular.
