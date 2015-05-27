@@ -36,6 +36,11 @@
 - [Michael Hartl's Ruby on Rails Tutorial](http://www.railstutorial.org/)
 - [Rails for Zombies](http://railsforzombies.org/)
 - [Devise + Angular](https://technpol.wordpress.com/2014/04/17/rails4-angularjs-csrf-and-devise/)
+- [React.js + Rails](https://www.airpair.com/reactjs/posts/reactjs-a-guide-for-rails-developers)
+- [Rails Deployment](https://www.digitalocean.com/community/tutorials/how-to-deploy-a-rails-app-with-unicorn-and-nginx-on-ubuntu-14-04)
+
+# Rails Testing
+- [RSpec-rails-examples](https://github.com/eliotsykes/rspec-rails-examples)
 
 # Text Editor Stuff
 
